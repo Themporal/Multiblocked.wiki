@@ -4,6 +4,8 @@ All multiblock definitions will be saved in the folder `"./multiblocked/definiti
 
 Let's demonstrate the visual editor by making an example electric blast furnace machine. The machine will use energy to smelt items into other items or fluids.
 
+_Tip: You can easily save your progress whenever you want to by clicking the capital **F** on the top right and then clicking **Save Pattern**_
+
 ***
 ## 1. Build your multiblock
 
@@ -93,3 +95,13 @@ To create a new **recipe** inside this **recipe map**, click the plus button in 
 On the left side are the consumed items and on the right side the produced items. To add a item press the plus button `*2`, now you can use JEI to drag an the item to change it. To add energy usage do the same thing and then change it to consume **per tick** by clicking the setting button `*4` and set amount the consumed amount. For fluids again do the same thing but in order to change the fluid you **CANNOT** be in **cheat mode** for JEI. Find the fluid you want to change to and drag it on top of the fluid you want to change. And finally ad an output item and change the **duration** of the recipe `*3`
 
 ![Recipe Map 2](https://github.com/Themporal/Images/blob/main/basic_ebf/controller_recipemap2.png?raw=true)
+
+## 9. FINISHED!
+
+All that is left to do is save the multiblock, this is done by first clicking the Finish button `*1` and Saving the Pattern `*2`
+
+![Finish and Save Pattern](https://github.com/Themporal/Images/blob/main/basic_ebf/controller_finished2.png?raw=true)
+
+## 10. Restart Required
+
+Now simply restart the game and try out your multiblock!
