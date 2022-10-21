@@ -105,3 +105,5 @@ All that is left to do is save the multiblock, this is done by first clicking th
 ## 10. Restart Required
 
 Now simply restart the game and try out your multiblock!
+
+<iframe width="893" height="473" src="https://www.youtube.com/embed/MJIBB3_telk" title="Electric Blast Furnace Multiblock" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
