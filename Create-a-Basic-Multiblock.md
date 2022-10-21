@@ -13,7 +13,7 @@ First place down your multiblock's structure, and use the Blueprint right click 
 
 _Tip: shift-right click to remove selected area!_
 
-![Multiblock build in world](https://github.com/Themporal/Images/blob/main/basic_ebf/controller_build.png?raw=true)
+![Multiblock build in world](https://github.com/Themporal/Images/blob/main/basic_ebf/controller_build2.png?raw=true)
 
 ## 2. Build the Blueprint Table
 
