@@ -106,4 +106,4 @@ All that is left to do is save the multiblock, this is done by first clicking th
 
 Now simply restart the game and try out your multiblock!
 
-[![IMAGE ALT TEXT HERE](https://i9.ytimg.com/vi/MJIBB3_telk/mq1.jpg?sqp=CIDPy5oG&rs=AOn4CLBBRC73wA61n6-oT1-U7WraZAvP9g)](https://www.youtube.com/watch?v=MJIBB3_telk&ab_channel=laurenspont)
+[![Everything Is AWESOME](//img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](//www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
