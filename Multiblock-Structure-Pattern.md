@@ -8,7 +8,7 @@ The multiblock used in the following example is an **electric assembler**. The m
 
 ![build](https://user-images.githubusercontent.com/38329479/197335798-7edda92e-3a8d-4b03-a363-19a4db644afc.png)
 
-### Adding a symbol
+## Adding a symbol
 
 There are also **Symbols**, these are used to tell the multiblock which blocks use which **Predicates**. When you create a multiblock, every type of block gets their own **symbol** and each symbol gets their own **Predicate**. You can add symbols by clicking **Add** `*2`.
 
@@ -18,20 +18,20 @@ We are going to start by adding a symbol so click **Add** `*2`, you'll see that 
 
 ![tabs](https://user-images.githubusercontent.com/38329479/197336299-778fe917-0d37-4f68-b8ac-eccaf68f6b81.png)
 
-### Adding a Predicate
+## Adding a Predicate
 
 To add a new **Predicate** simply click the **+** button `*1`. Now scroll down and click on the **Predicate Setting** button `*2`. Now you can replace the barrier block with a energy input hatch using JEI and edit the other settings as you wish.
 
 ![addPredicate](https://user-images.githubusercontent.com/38329479/197337005-9318f44c-8bd7-477e-9a0d-fc11635ed521.png)
 ![editPredicate](https://user-images.githubusercontent.com/38329479/197337070-50c15c88-33ab-4827-9dfc-8efac28d6bdd.png)
 
-### Adding a Predicate to Symbol
+## Adding a Predicate to Symbol
 
 Click on a block that uses the **Symbol** you want to add a predicate to. Now select the **Predicate** `*1` you want to add to the symbol. You can now click on the Arrow button `*2` to add the predicate to the symbol. Repeat this to add the newly created **Predicate** as well.
 
 ![addPredicateToSymbol](https://user-images.githubusercontent.com/38329479/197337206-1969e346-e9e9-4fe0-abb4-fc1dfeda2d72.png)
 
-### Minimum and Maximum count
+## Minimum and Maximum count
 
 If you want the possibility for players to choose how many inputs/outputs or other blocks they want to place. You can use **Min** and **Max** count settings in **Predicates**. 
 
