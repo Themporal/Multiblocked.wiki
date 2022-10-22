@@ -10,18 +10,22 @@ A list of everything Recipe related Multiblock adds to KubeJS.
 ```js
 // Input and Output
  // Items
-  .inputItem('Item').ignoreNBT()) 
-  .outputItem('Item').ignoreNBT())
-  .inputItems('Item1', 'Item2')
-  .outputItems('Item1', 'Item2')
+  .inputItem('Item').ignoreNBT()) | .outputItem('Item').ignoreNBT())
+  .inputItems('Item1', 'Item2') | .outputItems('Item1', 'Item2')
  // Fluids
-  .inputFluid('Fluid')
-  .outputFluid('Fluid')
+  .inputFluid('Fluid') | .outputFluid('Fluid')
+ // Forge Energy
+  .inputFE(int) | .outputFE(int)
  // Stress
-  .inputStress(int)
-  .outputStress(int)
+  .inputStress(int) | .outputStress(int)
  // Mekanism Gas
-  .input
+  .inputGas({type: '', amount: int}) | .outputGas({type: '', amount: int})
+ // Mekanism Slurry
+  .inputSlurry({type: '', amount: int}) | .outputSlurry({type: '', amount: int})
+ // Mekanism Infuse
+  .inputInfuse({type: '', amount: int}) | .outputInfuse({type: '', amount: int})
+ // Mekanism Pigment
+  .inputPigment({type: '', amount: int}) | .outputPigment({type: '', amount: int})
  // Mana
   .inputMana(int) | .outputMana(int)
 
