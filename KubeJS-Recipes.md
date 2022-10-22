@@ -72,3 +72,45 @@ onEvent('recipes', event => {
         .duration(100)
 })
 ```
+
+### Recipe Registry
+
+When you have allot of recipes it can be annoying to have manually add them all. Instead of adding every recipe one at a time you can use a registry to store all the information and then loop trough the registry and add all the recipes.
+
+```js
+const recipeRegistry = [
+  {
+    ore: 'minecraft:raw_iron',
+    ingot1: 'minecraft:iron_ingot',
+    ingot2: {item: 'alltheores:nickel_ingot', chance: '0.10'},
+    fluidInput: {fluid: 'minecraft:lava', amount: 1},
+    duration: 100
+  }, {
+    ore: 'minecraft:raw_gold',
+    ingot1: 'minecraft:gold_ingot',
+    ingot2: {item: 'alltheores:copper_ingot', chance: '0.05'},
+    fluidInput: {fluid: 'minecraft:lava', amount: 1},
+    duration: 100
+  }, {
+    ore: 'alltheores:raw_platinum',
+    ingot1: 'alltheores:platinum_ingot',
+    ingot2: {item: 'alltheores:tin_ingot', chance: '0.1'},
+    fluidInput: {fluid: 'tconstruct:blazing_blood', amount: 1},
+    duration: 50
+  }
+]
+
+onEvent('recipes', event => {
+  recipeRegistry.forEach((r) => {
+    event.recipes.multiblocked.multiblock("ebf")
+      .inputItem(r.ore)
+      .setPerTick(true)
+      .inputFluid(Fluid.of(r.fluidInput.fluid, r.fluidInput.amount))
+      .setPerTick(false)
+      .outputItem(`2x ${r.ingot1}`)
+      .setChance(r.ingot2.chance)
+      .outputItem(r.ingot2.item)
+      .duration(r.duration)
+  })
+})
+```
