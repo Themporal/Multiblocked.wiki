@@ -46,7 +46,7 @@ A list of everything Recipe related Multiblock adds to KubeJS.
 
 ```js
 onEvent('recipes', event => {
-    //Start the recipe by getting the RecipeMap for your Multiblock
+    // Smelt 1 cobblestone into 1 stone at 10FE/t
     event.recipes.multiblocked.multiblock("electric_smelting")
         .inputItem('minecraft:cobblestone')
         .outputItem('minecraft:stone')
@@ -60,7 +60,7 @@ onEvent('recipes', event => {
 
 ```js
 onEvent('recipes', event => {
-    //Start the recipe by getting the RecipeMap for your Multiblock
+    // Pulverize 1 iron ore to get 2 iron dust and a 25% chance for a nickel dust at 30FE/t
     event.recipes.multiblocked.multiblock("electric_pulverizing")
         .inputItem('minecraft:iron_ore')
         .outputItem('2x alltheores:iron_dust')
