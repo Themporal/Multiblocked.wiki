@@ -7,18 +7,18 @@ Multiblocked recipes like all KubeJS recipes are added in the `server_scripts` f
 A list of everything Recipe related Multiblock adds to KubeJS.
 ```js
 // Input and Output
-// Items
+ // Items
   .inputItem('Item').ignoreNBT()) 
   .outputItem('Item').ignoreNBT())
   .inputItems('Item1', 'Item2')
   .outputItems('Item1', 'Item2')
-// Fluids
+ // Fluids
   .inputFluid('Fluid')
   .outputFluid('Fluid')
-// Stress
+ // Stress
   .inputStress(int)
   .outputStress(int)
-// Mana
+ // Mana
   .inputMana(int)
   .outputMana(int)
 
