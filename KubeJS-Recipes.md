@@ -20,9 +20,10 @@ A list of everything Recipe related Multiblock adds to KubeJS.
  // Stress
   .inputStress(int)
   .outputStress(int)
+ // Mekanism Gas
+  .input
  // Mana
-  .inputMana(int)
-  .outputMana(int)
+  .inputMana(int) | .outputMana(int)
 
 // Alter Input and Output (place before the input or output to alter them)
   .setChance(int) // int <= 1
